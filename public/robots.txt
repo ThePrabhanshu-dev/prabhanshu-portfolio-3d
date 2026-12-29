@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theprabhanshu-dev.github.io/prabhanshu-portfolio-3d/sitemap.xml

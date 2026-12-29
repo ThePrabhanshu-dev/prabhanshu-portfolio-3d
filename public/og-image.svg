@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#121210"/>
+  <g stroke="#EAE6DF" stroke-opacity="0.14">
+    <path d="M64 0V630M1136 0V630M0 64H1200M0 566H1200"/>
+  </g>
+  <g transform="translate(940 300)">
+    <circle r="176" fill="none" stroke="#EAE6DF" stroke-opacity="0.85" stroke-width="2"/>
+    <g stroke="#EAE6DF" stroke-width="2">
+      <path d="M0-196V-176M196 0H176M0 196V176M-196 0H-176M138.6-138.6L124.5-124.5M138.6 138.6L124.5 124.5M-138.6-138.6L-124.5-124.5M-138.6 138.6L-124.5 124.5"/>
+    </g>
+    <circle r="122" fill="#1b1b17" stroke="#EAE6DF" stroke-opacity="0.3"/>
+    <circle r="74" fill="none" stroke="#c8c1b3" stroke-width="8"/>
+    <rect x="-74" y="-74" width="148" height="148" fill="#E6DDCB" transform="rotate(25)"/>
+    <rect x="-44" y="-44" width="88" height="88" fill="#EFE8DB" transform="rotate(10)"/>
+    <rect x="-22" y="-22" width="44" height="44" fill="#F4EEE2" transform="rotate(-28)"/>
+    <circle r="8" fill="#E04A2A"/>
+    <rect x="-4.5" y="-214" width="9" height="40" fill="#E04A2A"/>
+  </g>
+  <text x="64" y="122" fill="#8B877E" font-family="ui-monospace, 'Courier New', monospace" font-size="17" letter-spacing="3">PRABHANSHU SHUKLA — FULL-STACK ENGINEER</text>
+  <text x="60" y="290" fill="#EAE6DF" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="132" letter-spacing="-6">SOFTWARE</text>
+  <text x="60" y="412" fill="#EAE6DF" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="132" letter-spacing="-6">BUILT TO</text>
+  <text x="60" y="532" fill="#EAE6DF" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="142" letter-spacing="-3">hold.</text>
+  <rect x="392" y="506" width="20" height="20" fill="#E04A2A"/>
+  <text x="64" y="596" fill="#8B877E" font-family="ui-monospace, 'Courier New', monospace" font-size="15" letter-spacing="2.5">TYPESCRIPT · .NET · WEBGL · GLSL — INSTRUMENT 01 / 2026</text>
+</svg>
