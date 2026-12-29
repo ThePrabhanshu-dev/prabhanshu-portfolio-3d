@@ -1,0 +1,52 @@
+name: Bootstrap content
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch source archive
+        run: |
+          EXPECTED=a5c01b3f318d3cee5c93f2c78452753c481a475b184bc6d16f2bf5b0cb06bc31
+          curl -fsSL --retry 4 --retry-delay 5 -o /tmp/src.tar.gz "https://tmpfiles.org/dl/1798549893.77ce2d7d036507aa/wqAlE6heUl17/pf3d-src.tar.gz"
+          echo "$EXPECTED  /tmp/src.tar.gz" | sha256sum -c -
+          mkdir -p /tmp/src
+          tar -xzf /tmp/src.tar.gz -C /tmp/src
+
+      - name: Sync tree and commit
+        run: |
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a /tmp/src/. .
+          git add -A
+          git -c user.name="Prabhanshu Shukla" -c user.email="prabhupandit82@gmail.com" commit -q -F - <<'MSG'
+          Build Instrument 01: editorial 3D portfolio for Prabhanshu
+
+          A handcrafted Vite + React 19 + TypeScript portfolio with a procedural
+          Three.js/GLSL "Index Dial" hero, scroll-linked camera choreography, a
+          cursor-following shader preview for the works index, a pinned horizontal
+          process timeline, and a validated contact form.
+
+          - Design system: obsidian/paper grounds, bone/graphite ink, one vermilion signal
+          - Data: eight real public repos with case studies in src/data/siteConfig.ts
+          - Fallbacks: SVG schematic for no-WebGL / reduced motion, low-power 3D path
+          - Deploy: GitHub Pages workflow, Vercel-ready static build, Freebuff Sites manifest
+
+          🤖 Generated with Freebuff
+
+          Co-Authored-By: Freebuff <noreply@freebuff.com>
+          MSG
+          git push origin HEAD:main
+
+      - name: Remove bootstrap workflow
+        run: |
+          git rm -q .github/workflows/bootstrap.yml
+          git -c user.name="Prabhanshu Shukla" -c user.email="prabhupandit82@gmail.com" commit -q -m "Remove temporary bootstrap workflow"
+          git push origin HEAD:main
